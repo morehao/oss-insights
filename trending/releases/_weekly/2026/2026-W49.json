@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "date": "2026-12-06",
+  "period": "weekly",
+  "contentHash": "sha256:a4e9362e8479caf1521e879e693cc63b05d5d27ecf9f6843ac9dc1b325da1261",
+  "contentHashAlgo": "jcs-sha256-v1",
+  "coreVersion": "0.13.4",
+  "generatedAt": "2026-11-30T00:07:26.076813Z",
+  "count": 1,
+  "degraded": false,
+  "repos": [
+    {
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "latestTag": "dsh-v0.2.3-alpha.3",
+      "newCount": 1,
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-29",
+      "releases": [
+        {
+          "id": 461548522,
+          "tag": "dsh-v0.2.3-alpha.3",
+          "name": "v0.2.3-alpha.3",
+          "kind": "release",
+          "publishedAt": "2026-11-28T12:36:49Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.2.3-alpha.3) | [English](#en-v0.2.3-alpha.3)\n\n\u003ch3 id=\"cn-v0.2.3-alpha.3\"\u003e新增功能\u003c/h3\u003e\n\n- 添加语音输入 DeepSeek 云端识别能力。 @LegGasai\n- 添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai\n- 添加 Office 桌面原生预览插件（实验性），可在侧栏或浮窗中预览文档、缩放和选取内容，也可全屏放映幻灯片。 @yudshj\n- 添加 IM 即时通讯插件（实验性），可在群聊和私聊中向智能体发起任务并接收回复。 @shigma, @std-microblock\n- 插件管理页新增「连接器」标签，可管理官方连接器、添加和测试自定义 MCP 服务器；官方连接器也可从推荐卡片安装。 @grllll, @ZiyaZhang\n\n### 体验优化\n\n- 对话和轨迹按来源显示系统指令更新，轨迹还可查看当时生效的提示词和工具增删。 @Tuyixiang\n- 完善子智能体的对话输入支持度，支持切换模型和选择图片附件，发送与停止入口与主会话保持一致。 @Dudu-0223, @turtle2099, @Yifffan\n- 工作区文件树可展开指向工作区外的目录链接并浏览其中的文件，写入权限不变。 @LegGasai\n- 启用工作树支持后，以链接的 Git 工作树为根目录的会话可以在工作区写入模式下暂存并提交更改。 @LegGasai\n- 集中审阅 GitHub PR 和 GitLab 合并请求，支持暂存、还原本地文件和查看其他工作树的改动。 @LegGasai, @shigma\n- 统一交付、模型重试与工具行的显示和查看入口，可从重试记录直接打开对应请求的轨迹。 @turtle2099, @Yifffan, @imccyu, @std4453\n- 优化会话视图 PTC 的交互形式。 @Dudu-0223, @imccyu, @Tuyixiang\n- 实验性时间线可显示更完整的报告摘要，点开卡片即可查看子报告；暂停或继续时会提示是否在等待确认。 @Magolor\n- 可开启待办提醒：任务清单仍有未完成项且连续多条助手消息未更新清单时，提醒智能体核对进度；默认关闭。 @kermanx\n- 可从会话标题的「更多」菜单直接复制当前会话 ID。 @turtle2099, @CreatixChu, @mektpoy, @tianyicui\n- macOS 桌面应用全屏时侧栏使用不透明背景，窗口模式保留毛玻璃效果。 @turtle2099, @Yifffan, @std4453\n- 可在对话中用 `@` 查找并引用已安装的插件，让智能体获知插件的版本、安装位置和启用状态。 @turtle1999\n- 手动刷新插件列表时，刷新按钮会显示已检查更新的插件数量和总数。 @turtle2099\n- 通用设置按用途分组；模型设置支持拖动排序，并可直接更换或清除 API 密钥。 @Yifffan, @LegGasai\n\n### 问题修复\n\n- 修复步骤开始前非预期异常可能导致待处理消息丢失的问题。 @liukx0205\n- 修复智能体思考下一步时工作步骤未显示已完成操作的问题。 @turtle2099, @imccyu\n- 修复智能体正常等待子智能体、后台任务或用户回答时误触发重复工具调用提醒的问题。 @turtle2099, @Magolor, @koalazf99\n- 修复工具请求低于当前沙箱权限时被拒绝的问题：调用沿用当前权限，请求更高权限仍需审批。 @turtle2099\n- 修复会话持续输出时，统计和上下文用量面板偏离的问题。 @shigma\n- 修复查看子智能体会话时侧栏丢失选中状态的问题。 @turtle2099, @yudshj\n- 修复部分 Linux 环境中 CLI 输出版本号后偶发卡住导致 SDK 启动预检超时的问题。 @koalazf99\n- 修复远程 MCP 的流式 HTTP 会话失效后工具持续不可用的问题。 @grllll\n- 修复系统时间读数未标记为系统提醒的问题。 @turtle2099, @kermanx\n- 发送消息、搜索工作区文件等操作失败时返回包含具体原因的错误信息 @turtle2099\n- 修复插件更新因构建脚本被拦截而无法继续的问题，可在更新对话框中批准相关脚本并重试。 @turtle2099\n- 修复从源码启动 Web 时扫码登录停在登录页的问题。 @EricMoin\n- 修复通过 npm 安装 DSH 时重复安装 Zod 的问题，减少安装占用的磁盘空间。 @LegGasai\n- 修复插件页失败提示中按钮文字溢出和错误重复的问题，并避免插件开关在操作后短暂回到可点击的旧状态。 @LegGasai, @turtle2099\n- 修复从会话标题打开菜单时，侧栏行误显示操作按钮并截断标题的问题。 @turtle2099, @lsdsjy, @winewill\n- 修复手动排序时本页新建的分支会话落到列表底部的问题，分支会话会排在来源会话上方。 @turtle2099, @std4453\n- 修复对话中的气泡和连续预览图片间距，以及宽表格左侧空白和滚动条错位问题。 @shigma, @turtle2099, @imccyu, @Yifffan\n- 修复实验性统计视图加载较早轮次时阅读位置跳动的问题，统计偏好会在浏览器内保留。 @mektpoy\n- 修复 pi-ai 将无效工具参数误判为不可重试错误的问题。 @turtle2099, @LegGasai\n- 修复仅使用 DeepSeek 账号重新登录时，新会话的默认模型和推理强度被重置的问题。 @LegGasai\n- 修复 LiveShare 分享者在桌面端无法登录的问题；分享断线后，只要链接仍有效，就能用原链接重连。 @mektpoy\n\n### 其他变更\n\n- 文件编辑模式切换为 `apply_patch` 工具。 @sjw1231\n- Web 和桌面客户端升级至 React 19，开发者需适配相关依赖及类型变化。 @imccyu\n- Web 插件支持按包启用实验性 JavaScript 与样式隔离，开发者需更新依赖旧插槽 DOM 层级的选择器，并适配全局 Hook 的变化。 @imccyu\n- 调整依赖 ui-slots/ui-primitives/ui-dockkit 为插件包，并支持包内分片加载，开发者需关注适配指南。 @imccyu\n- Computer Use 可区分已安装和运行中的应用、请求启动新实例并按需读取界面变化；完善跨会话授权和权限提示。 @Tuyixiang, @CreatixChu, @Dudu-0223, @huoyaoyuan\n- 调整同名插件的加载规则：按 Bundle 配置声明的依赖路径加载，不再因插件引入同名包导致启动失败。 @imccyu\n- 调整 pi-ai 模型提供商配置，部署方可追加模型路由而不覆盖用户的配置，模型设置会同时列出两者。 @LegGasai\n- 调整 SDK 默认组合，提供宿主检查工具 `cordis_inspect`，并支持连接已配置或由插件注册的 MCP 服务器；`sdk-minimal` 不变。 @sjw1231, @imccyu\n- 调整 OpenTelemetry 上报配置，支持按批发送。 @mektpoy\n- 调整插件开发指引：用户等待或持续关注耗时操作时，界面需显示进度条。 @turtle1999\n- 调整文件系统 API，新增 `writeBytes`，支持在本地、沙箱及 SSH 环境中原样写入字节。 @shigma\n- 调整 Office 工具命名为 `document_*`，PDF 渲染可指定后端并优先使用可用的 Poppler；Linux 平台使用原生二进制替换 WASM。 @yudshj\n- 调整工作区改动记录的默认 Git 命令超时为 3 秒，减少工具调用等待；超时后会跳过本轮改动卡片。 @turtle2099, @CreatixChu\n- 调整 MCP 服务器配置，支持按独立插件条目增删和启停服务器。 @grllll\n- 调整自动化任务接口，插件可向现有任务提交观测数据，与已保存的任务指令一起投递。 @Chinesezjc\n- 调整原生 DeepSeek 推理请求元数据，通过 HTTP 请求头标记子智能体及其直接父会话。 @Dudu-0223\n- 添加实验性执行环境接口，插件可逐次选择本地或 SSH 环境执行函数并回调，执行使用环境自身权限。 @turtle2099, @Tuyixiang, @turtle1999\n- 调整工具扩展接口，原工具执行器改为可组合的 Native/PTC 注册表，自定义插件和配置需按新接口迁移。 @turtle1999\n- 调整 PTC 工具说明，明确直接 inspect 工具结果会显示该次调用返回的文本。 @kermanx\n- 调整可选的 SQLite 会话存储，支持 SQL 事件查询、调用统计和闲置会话归档。 @Magolor\n- 调整源码启动诊断：主进程接近堆上限时保存堆快照，发生致命错误时保存诊断报告。 @turtle2099\n- 调整桌面更新渠道默认配置。 @winewill\n- 添加侧栏对话插件（实验性），需使用命令行安装，可用 `/side` 从当前对话分支并在右侧栏续聊。 @liukx0205\n\n\u003ch3 id=\"en-v0.2.3-alpha.3\"\u003eNew Features\u003c/h3\u003e\n\n- Voice inp",
+          "summary": "这个版本是 dsh-v0.2.3-alpha.3，属于功能密集的 alpha 版本，新增多模态入口与一批实验性插件，同时伴随多项面向开发者的接口调整。\n\n**主要变更**\n- 新增语音输入，接入 DeepSeek 云端识别，并加入实验性语音朗读插件。\n- 新增实验性 Office 原生预览、IM 即时通讯，以及插件管理页的「连接器」标签，支持官方连接器与自定义 MCP。\n- 对话与轨迹可展示系统指令更新来源，轨迹还能回看当时生效的提示词与工具增删。\n- 子智能体对话输入支持切换模型和图片附件；文件树可展开工作区外目录链接。\n- 集中审阅 GitHub PR 与 GitLab 合并请求，支持暂存、还原和查看其他工作树改动。\n- 新增待办提醒、复制会话 ID、用 @ 引用插件，以及插件刷新显示检查数量。\n- 修复步骤开始前异常导致待处理消息丢失、工具请求因低于沙箱权限被拒、远程 MCP 流式 HTTP 会话失效、Linux CLI 版本号后卡住，以及 npm 安装重复 Zod 等问题。\n\n**破坏性变更**\n- 文件编辑模式切换为 apply_patch 工具。\n- Web 与桌面客户端升级至 React 19，依赖与类型需适配。\n- 工具扩展接口改为可组合的 Native/PTC 注册表，自定义插件与配置需迁移。\n- Web 插件启用实验性 JS 与样式隔离，旧插槽 DOM 选择器和全局 Hook 需更新。\n- 依赖 ui-slots、ui-primitives、ui-dockkit 调整为插件包，并支持包内分片加载。\n- 在其他变更中还调整了文件系统 API、pi-ai 提供商配置、MCP 配置与自动化任务接口等。\n\n**升级建议**\n- 该版本新增能力多、修复覆盖广，但带有多项接口与运行时升级；普通用户可尝鲜，插件与 SDK 开发者需先阅读适配指南并验证兼容性后再升级。",
+          "summarySource": "model"
+        }
+      ]
+    }
+  ]
+}

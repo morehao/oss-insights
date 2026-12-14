@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "date": "2026-12-20",
+  "period": "weekly",
+  "contentHash": "sha256:65a0460bc9b7f54d3b3c86dded175c0ae05353de21c410c191f6a35a4ec7e93c",
+  "contentHashAlgo": "jcs-sha256-v1",
+  "coreVersion": "0.13.4",
+  "generatedAt": "2026-12-14T00:00:26.195237Z",
+  "count": 5,
+  "degraded": false,
+  "repos": [
+    {
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "latestTag": "dsh-v0.3.0-rc.1",
+      "newCount": 2,
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13",
+      "releases": [
+        {
+          "id": 479439643,
+          "tag": "dsh-v0.3.0-rc.1",
+          "name": "v0.3.0-rc.1",
+          "kind": "release",
+          "publishedAt": "2026-12-12T12:06:13Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.3.0-rc.1) | [English](#en-v0.3.0-rc.1)\r\n\r\n作为 0.3.0 系列的首个候选版本，本版本汇总了自 v0.2.2-rc.5 以来的主要用户和开发者相关变更。\r\n\r\n\u003ch3 id=\"cn-v0.3.0-rc.1\"\u003e新增功能\u003c/h3\u003e\r\n\r\n- 新增代码审阅页面：可集中查看和处理本人相关的 PR，页面内可打开会话与智能体协作审阅，单个变更请求也可在右侧边栏标签中打开。 @LegGasai, @shigma, @imccyu, @turtle2099, @ZiyaZhang\r\n- 新增安装和管理 MCP 与 CLI 连接器能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉等官方连接器。支持统一管理账号与授权，按需加载 MCP 工具、从 Codex 和 Claude Code 导入 MCP 服务器。 @grllll, @ZiyaZhang\r\n- 新增 Web 远程连接设置，支持二维码、登录链接和设备配对管理，同时提供插件标准化连接鉴权 API。 @EricMoin, @imccyu, @LegGasai\r\n- 新增会话状态面板，可将环境、变更请求、子智能体、侧栏对话、后台任务等领域信息聚合或明细展示。 @LegGasai, @Tuyixiang, @imccyu\r\n- 新增会话已读/未读状态，完成后提醒未读，可用菜单或快捷键切换；改善最近会话切换并保留侧栏状态。 @Saafo, @imccyu\r\n- 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 [导入 DeepSeek 对话指南](https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import)。 @LegGasai\r\n- 添加语音输入 DeepSeek 云端识别能力。 @LegGasai\r\n- 插件市场支持添加 Git 仓库作为插件来源，私有仓库中的插件也能浏览和安装。 @acehinnnqru\r\n- 添加语音朗读插件（实验性），可用 DeepSeek 语音合成朗读已完成的助手回复。 @LegGasai\r\n- 新增会话续跑插件（实验性），可在重启后自动或显式确认被中断需要继续的会话。 @turtle2099, @CreatixChu, @LegGasai, @imccyu, @tianyicui, @turtle1999\r\n- 新增时间线插件（实验性）：可查看智能体任务树、阻塞事项和进展报告，会话讨论记录。 @Magolor\r\n- 新增侧栏对话（实验性）：可用 `/side` 从当前会话派生并在右侧栏继续对话，支持重命名、归档和重新打开。 @liukx0205, @turtle2099, @Dudu-0223, @Magolor, @Yifffan, @imccyu\r\n- 新增 IM 即时通讯插件（实验性）：支持 QQ、Telegram、飞书和 Lark，可扫码创建或绑定机器人，在群聊和私聊中向智能体发起任务、收发文本、富文本及媒体消息。 @shigma, @std-microblock\r\n\r\n### 体验优化\r\n\r\n- 工作区菜单新增“归档所有会话”，可一次归档该工作区的全部未归档会话。 @std4453\r\n- 支持将侧栏会话、指定文件作为引用添加到对话草稿中。 @turtle2099, @Kaige-Gao, @liukx0205, @mektpoy\r\n- 右侧栏文件目录树支持打开消息中指向目录的链接，并支持展开工作树外目录。 @shigma, @LegGasai\r\n- 在空白输入框按 ↑ 可召回本会话已发送的消息文本，再用 ↑/↓ 浏览，不覆盖正在编辑的草稿。 @std4453\r\n- 可从会话标题的「更多」菜单直接复制当前会话 ID。 @turtle2099, @CreatixChu, @mektpoy, @tianyicui\r\n- 对话和轨迹按来源显示系统指令更新，轨迹还可查看当时生效的提示词和工具增删。 @Tuyixiang\r\n- 可开启待办提醒：任务清单仍有未完成项且连续多条助手消息未更新清单时，提醒智能体核对进度；默认关闭。 @kermanx\r\n- 可在对话中用 `@` 查找并引用已安装的插件，让智能体获知插件的版本、安装位置和启用状态。 @turtle1999\r\n- 优化搜索列表的模糊与跨语言匹配，例如输入 cpt 可找到 /compact；新建会话时可按名称或目录路径搜索工作区。 @turtle1999, @acehinnnqru\r\n- 改善 web_fetch 网络失败时的提示，显示可读的失败原因和处理建议。 @turtle2099, @Elevator14B\r\n- Office 技能统一通过 /office 提供 Word、PowerPoint 和 Excel 指引，旧格式命令和自定义配置需迁移；内置 Python 提供 pypdf，Office 指引也说明如何用它处理已有 PDF。 @yudshj\r\n- 可从对话中的压缩记录在右侧栏预览手动或自动生成的上下文压缩摘要。 @yudshj\r\n- 可将普通会话从列表拖到右侧栏打开并继续对话，无需离开当前会话。 @turtle2099, @Yifffan, @liukx0205\r\n- 优化工作树与本地变更体验：工作树内可在 workspace-write 模式暂存和提交，支持从远端分支创建、自定义分支名及首条消息后创建；本地变更支持暂存、还原和查看其他分支与工作树；同时完善变更请求状态反馈、窄窗口布局和差异评审，并修复工作树基准比较及 PTC 内操作的 PR 未绑定问题。 @LegGasai, @imccyu, @turtle2099\r\n- 完善子智能体对话体验与主对话一致：支持选择图片附件、切换当前会话模型和更新可用模型，并且优化父子消息来源/通知、授权设置等使用体验。 @Dudu-0223, @turtle2099, @Yifffan\r\n- 完善子智能体与父会话的交互和状态同步，优化侧栏状态、消息继承分割标志、停止原因、等待期间提醒体验。 @turtle2099, @Dudu-0223, @Kaige-Gao, @imccyu, @Yifffan, @yudshj, @Magolor, @koalazf99\r\n- 改进 PTC 展示：工作步骤中的工具行采用统一布局，折叠的程序调用会概括子调用活动与次数，会话中的 `run_code` 与 `cua_run_code` 默认折叠为可展开摘要。 @Tuyixiang, @Dudu-0223, @imccyu\r\n- 统一交付、模型重试与工具行的显示和查看入口，可从重试记录直接打开对应请求的轨迹。 @turtle2099, @Yifffan, @imccyu, @std4453\r\n- 优化 DeepSeek 模型多张图片并发上传、限流重试、上传无响应问题，pi-ai 适配器会按尺寸和字节上限缩图，并正确估算图片 token。自定义图片配置需按升级指南适配。 @CreatixChu, @LegGasai, @Dudu-0223\r\n- 改善整体性能：加快首页、插件页和会话的启动与加载，提升流式输出、长会话滚动与轮次导航、拖动右侧栏、工作区文件搜索、子智能体列表、会话列表的响应，并减少内存占用与 Markdown 大表格、列表卡顿。 @turtle2099, @imccyu, @yudshj, @std-microblock, @turtle1999\r\n- 通用设置按用途分组；模型设置支持拖动排序，并可直接更换或清除 API 密钥。 @Yifffan, @LegGasai\r\n- 改进插件页与插件管理体验：完善安装、更新、失败提示和重启指引，插件刷新会显示进度与计数，插件页提供设置与启停入口；设置窗口不再提供插件管理入口。 @turtle2099, @LegGasai, @turtle1999, @Yifffan, @ZiyaZhang\r\n- 改进侧栏终端：用户接管 Agent 终端后可点击“交还给 Agent”恢复 Agent 的输入权。 @LegGasai\r\n- 优化自动化任务的推荐、删除确认和会话标记，新增「每周回顾」推荐。 @ZiyaZhang, @turtle2099, @turtle1999\r\n- 桌面版可从应用菜单直接打开「设置」，菜单同步显示当前生效的单步快捷键。 @lsdsjy\r\n- 优化界面显示与列表交互，统一图标、对齐和间距，改善侧栏滚动与拖动排序，修复多处显示问题。 @turtle2099, @grllll, @yixiangihsiang, @shigma, @std4453, @oraluben, @winewill, @07akioni\r\n\r\n### 问题修复\r\n\r\n- 修复步骤开始前非预期异常可能导致待处理消息丢失的问题。 @liukx0205\r\n- 修正提问卡片提前关闭时已填写的答案丢失、编辑中的排队消息被取走时修改丢失的问题，丢失内容暂存至草稿框 @turtle2099, @liukx0205, @mektpoy\r\n- 修复切换会话时草稿附件丢失的问题，上传和图片预览也会保留。 @mektpoy\r\n- 修复切换模型后首个请求超出上下文时会话卡住的问题，自动恢复和 /compact 改用最近回答的模型生成摘要。 @LegGasai\r\n- 修复开启配置热重载时，修改人设或沙箱配置会导致插件重启、SDK 连接握手丢失以及已打开会话",
+          "summary": "这是 0.3.0 系列的首个候选版本，汇总了自 v0.2.2-rc.5 以来的主要用户与开发者变更。\n\n**主要变更**\n- 新增代码审阅页面，可集中处理本人相关 PR，并在页面内打开会话与智能体协作审阅。\n- 新增 MCP 与 CLI 连接器的安装和管理能力，提供 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议、钉钉等官方连接器，支持账号授权统一管理、按需加载 MCP 工具，以及从 Codex 和 Claude Code 导入 MCP 服务器。\n- 新增 Web 远程连接设置，支持二维码、登录链接与设备配对，并提供插件标准化连接鉴权 API。\n- 新增会话状态面板，聚合展示环境、变更请求、子智能体、侧栏对话、后台任务等领域信息。\n- 新增会话已读/未读状态与完成后提醒，可经菜单或快捷键切换。\n- 支持导入已登录 DeepSeek 账号的会话，并提供聊天模式体验；新增 DeepSeek 云端语音输入。\n- 插件市场支持添加 Git 仓库作为插件来源，私有仓库插件也可浏览安装。\n- 新增多个实验性能力：语音朗读、会话续跑、时间线、侧栏对话（/side）、IM 即时通讯插件（QQ、Telegram、飞书、Lark）。\n- 体验优化覆盖面较广：归档全部会话、引用侧栏会话与文件、输入框按 ↑ 召回已发消息、复制会话 ID、待办提醒、@ 引用插件、模糊与跨语言搜索、web_fetch 失败提示、工作树与本地变更操作、子智能体对话对齐主对话、PTC 展示统一、DeepSeek 多图上传与限流重试优化，以及首页、插件页、会话加载与长会话滚动等性能改进。\n- 修复待处理消息丢失、提问卡片提前关闭导致答案丢失、切换会话草稿附件丢失、切换模型后首个请求超上下文卡住等问题。\n\n**破坏性变更**\n- Office 技能统一改由 /office 提供 Word、PowerPoint 和 Excel 指引，旧格式命令和自定义配置需迁移。\n- 自定义图片配置需按升级指南适配。\n- 设置窗口不再提供插件管理入口，插件管理改在插件页进行。\n- 说明中另提及配置热重载相关修复，但该条内容在提供文本中被截断，具体影响无法确认。\n\n**升级建议**\n- 作为候选版本，适合希望提前体验代码审阅、连接器生态与实验性插件的用户试用。\n- 使用旧 Office 命令或自定义图片配置的用户，升级前应先按升级指南完成迁移。\n- 生产环境建议等待正式版，或在充分验证后再升级。",
+          "summarySource": "model"
+        },
+        {
+          "id": 478255166,
+          "tag": "dsh-v0.3.0-alpha.1",
+          "name": "v0.3.0-alpha.1",
+          "kind": "release",
+          "publishedAt": "2026-12-11T13:42:33Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-alpha.1",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.3.0-alpha.1) | [English](#en-v0.3.0-alpha.1)\n\n\u003ch3 id=\"cn-v0.3.0-alpha.1\"\u003e新增功能\u003c/h3\u003e\n\n- 支持导入已登录的 DeepSeek 账号的 DeepSeek 会话，并提供 \"聊天模式\" 对话体验，详见 [导入 DeepSeek 对话指南](https://deepseek-harness.github.io/deepseek-harness/guide/deepseek-chat-import)。 @LegGasai\n- 支持在设置的远程连接中查看和管理已登录设备与在线状态。 @EricMoin\n\n### 体验优化\n\n- 统一会话面板进信息呈现结构，支持自动折叠、悬停详情与停止操作，同时优化会话岛进行中状态效果。 @Tuyixiang\n- 改进代码评审：评论跟随代码行定位，评审列表支持条件筛选，优化移动端布局。 @LegGasai, @imccyu, @turtle2099, @ZiyaZhang\n- 改进侧栏终端：用户接管 Agent 终端后可点击“交还给 Agent”恢复 Agent 的输入权。 @LegGasai\n- 改善首页及插件页面启动速度，会话初始化及流式更新速度，工作区文件搜索速度。 @turtle2099, @yudshj, @imccyu\n- 优化列出子智能体的速度，避免重复读取会话日志。 @Dudu-0223\n- 支持将会话从侧栏拖到输入框，在当前光标处插入该会话的引用。 @turtle2099, @liukx0205, @mektpoy\n\n### 问题修复\n\n- 修复回复中的多列表格超出正文宽度的问题：优先在正文内换行，仍放不下时在表格内横向滚动。 @turtle2099, @ZiyaZhang\n- 修复在多协议内置模型提供商中手动添加目录外模型时的报错，改为说明原因并引导使用自定义模型 API。 @LegGasai\n- 修复回复持续输出时访问模式菜单向上偏移甚至移出窗口的问题。 @turtle2099, @imccyu\n- 修复在工作树中合并或变基基准分支后，本地变更把基准分支的提交算作自身改动的问题。 @LegGasai\n- 修复飞书机器人长连接进入半开状态后无法自动检测并重连的问题；QQ 机器人心跳未确认时也会立即重连。 @std-microblock\n- 修复设置页无法保存被 home patch 覆盖的配置项的问题，保存时会更新该覆盖，重置后回到当前配置组合继承的值。 @turtle2099, @LegGasai, @turtle1999\n- 修复左侧留白足够时历史跳转条仍隐藏的问题，现在会根据可用空间自动显示或隐藏。 @turtle2099, @Magolor, @Yifffan\n- 修复 Windows 上损坏的 PDF 或 Office 文档导致渲染卡住的问题。 @yudshj\n- 修复会话重新出现在 Host 列表后输入框仍锁定为“会话不可用”、需刷新页面的问题。 @turtle2099\n- 调整 grep / glob 在部分路径无法读取时的行为，由丢弃已找到结果调整为返回部分结果并标注搜索不完整。 @turtle2099\n- 修复自定义 Anthropic 路由在工具列表变化后因 thinking 签名失效被拒绝的问题。 @LegGasai\n- 修复选区跨过行内代码时引用按钮偏离选区中心的问题。 @turtle2099, @Yifffan, @lsdsjy\n- 修复设置窗口中的“插件管理”入口会关闭窗口并跳转插件页的问题，现移除该入口，可从左侧栏进入插件页。 @turtle2099, @Yifffan, @ZiyaZhang, @turtle1999\n- 修复开启配置热重载时，修改人设或沙箱配置会导致插件重启、SDK 连接握手丢失以及已打开会话不可用的问题。 @LegGasai\n- 修正提问卡片提前关闭时已填写的答案丢失、编辑中的排队消息被取走时修改丢失的问题，丢失内容暂存至草稿框 @turtle2099, @liukx0205, @mektpoy\n- 修复 pi-ai 路由在压缩与工具结果保留时未估算图片 token 的问题。 @Dudu-0223\n- 改进连接器页面：未安装的官方连接器可打开详情页查看介绍与功能预览并直接安装。 @grllll\n- 修复 Desktop 中放大 Office 文档或拖宽右侧面板后，文档预览会退回简化渲染、显示效果变差的问题。 @yudshj\n- 修复 run_code 超时或中断时取消操作未及时传给进行中的工具调用的问题。 @kermanx\n\n### 其他变更\n\n- 移除 `agent-loop` 工厂方法和声明式 `agents` 配置，统一经 `ctx.agents` 创建与恢复 Agent，相关插件需按升级指南适配。 @Dudu-0223\n- 拆分 dsh-session-projection 相关运行时状态管理至 SessionData，相关插件需按升级指南适配。 @imccyu, @mektpoy\n- 调整（实验性）侧栏对话功能：支持重命名、归档等操作，优化会话面板内容。 @liukx0205\n- 调整（实验性） 开发者工具：新增主线程卡顿检测能力，并支持配置参数。 @turtle1999\n- 调整（实验性）开发者工具：新增 Slot 声明、注册项、元素布局定位能力。 @imccyu\n- 调整（实验性）Computer Use：支持持久化应用单次授权，优化操作行为指南，改进后台输入、窗口活动提醒与应用启动，并修复应用辅助功能树读取失败和旧连接清理后的恢复问题。 @CreatixChu, @Tuyixiang, @Dudu-0223, @ZiyaZhang, @huoyaoyuan, @koalazf99, @yudshj\n- Computer Use 支持在桌面端以浮窗形式预览当前回合 Computer Use 最近操作的系统窗口。 @yudshj\n- 调整请求标识：使用 DeepSeek 账号发起的请求会携带客户端平台与版本。 @turtle2099, @LegGasai, @lsdsjy\n- 调整会话日志与反馈遥测的环境字段一致性：操作系统版本、架构。 @kurisu-2002\n- 移除会话日志遥测逐事件上报配置，仅保留按批次上报。 @kurisu-2002\n- 支持从 Codex 和 Claude Code 导入 MCP 服务器。 @grllll\n- 更新并适配企业微信、钉钉、飞书与腾讯会议连接器固定的 CLI 与技能指南版本。 @grllll\n- 添加“文件预览” CodeMirror 实现，开启后代码文件预览支持文件内查找、匹配导航与一键复制。 @turtle1999\n- SDK 添加 `sdk-preset` profile，适配与 Web 相同的 Agent 预设，并支持配置热重载。 @LegGasai\n- PTC 运行时支持禁用 Node API，仅保留标准 JavaScript 能力与显式绑定的模块，通过 disableNodeApi 显式开启。 @kermanx\n- 支持 Linux 桌面版 x64 AppImage 打包与应用内更新。 @winewill\n- 升级 pi-ai 适配器至 1.9.0，更新模型目录。 @LegGasai\n\n\u003ch3 id=\"en-v0.3.0-alpha.1\"\u003eNew Features\u003c/h3\u003e\n\n- Import DeepSeek conversations from your signed-in DeepSeek account and use the built-in Chat mode; see the [Import DeepSeek chats guide](https://deepseek-harness.github.io/deepseek-harness/en/guide/deepseek-chat-import). by @LegGasai\n- View and manage signed-in devices and their online status in Remote Connection settings. by @EricMoin\n\n### Improvements\n\n- Unify how the session panel presents information, with auto-collapse, hover details, and stop actions, and refine the session island's in-progress state. by @Tuyixiang\n- Improve code review: comments follow their code lines, review lists support filters, and mobile layouts are more compact. by @LegGasai, @imccyu, @turtle2099, @ZiyaZhang\n- Improve the sidebar terminal: hand a taken-over Agent terminal back to the Agent to restore its input control. by @LegGasai\n- Speed up the home page and plugin pages, sessi",
+          "summary": "dsh-v0.3.0-alpha.1 是一个以新功能、体验优化和大量修复为主，同时包含需要适配的接口变更的 alpha 版本。\n\n**主要变更**\n- 新增导入已登录 DeepSeek 账号会话的能力，并提供聊天模式对话体验。\n- 设置中的远程连接支持查看和管理已登录设备与在线状态。\n- 统一会话面板的信息呈现，支持自动折叠、悬停详情与停止操作；侧栏会话可拖入输入框，在当前光标处插入引用。\n- 改进代码评审：评论跟随代码行定位，列表支持条件筛选，并优化移动端布局。\n- 侧栏终端在被用户接管后可点“交还给 Agent”恢复输入权。\n- 优化首页、插件页启动速度，会话初始化与流式更新速度，工作区文件搜索速度，以及子智能体列出速度。\n- 新增文件预览的 CodeMirror 实现（可选），支持文件内查找、匹配导航与一键复制；支持从 Codex 和 Claude Code 导入 MCP 服务器。\n- 支持 Linux 桌面版 x64 AppImage 打包与应用内更新。\n- 升级 pi-ai 适配器至 1.9.0 并更新模型目录。\n\n**问题修复**\n- 修复多列表格超宽、访问模式菜单偏移或移出窗口、平台文档渲染卡住、历史跳转条不显示等界面问题。\n- 修复设置页无法保存被 home patch 覆盖的配置项；修复设置窗口插件管理入口会关闭窗口并跳转的问题。\n- 修复开启配置热重载时，修改人设或沙箱配置导致插件重启、SDK 握手丢失和会话不可用。\n- 修复飞书机器人长连接半开状态无法自动重连，QQ 机器人心跳未确认时也会立即重连。\n- 修复工作树中合并或变基后本地变更误算基准分支提交；调整 grep / glob 在部分路径不可读时返回部分结果并标注搜索不完整。\n- 修复自定义 Anthropic 路由因 thinking 签名失效被拒绝，以及 pi-ai 路由未估算图片 token 的问题。\n- 修复提问卡片提前关闭时答案丢失、排队消息修改丢失，内容暂存至草稿框；修复 run_code 超时或中断时取消未及时传递。\n- 修复会话重新出现在 Host 列表后输入框仍锁定为“会话不可用”的问题。\n\n**破坏性变更**\n- 移除 agent-loop 工厂方法和声明式 agents 配置，统一经 ctx.agents 创建与恢复 Agent；相关插件需按升级指南适配。\n- 将 dsh-session-projection 相关运行时状态管理拆分至 SessionData；相关插件需按升级指南适配。\n- 移除会话日志遥测逐事件上报配置，仅保留按批次上报。\n- PTC 运行时默认行为涉及 Node API 禁用，需通过 disableNodeApi 显式开启。\n\n**升级建议**\n- 对普通用户，本版本修复项密集，值得升级；但作为 alpha 版本，建议先在小范围验证。\n-…",
+          "summarySource": "model"
+        }
+      ]
+    },
+    {
+      "fullName": "morehao/dsh-github-trending",
+      "url": "https://github.com/morehao/dsh-github-trending",
+      "latestTag": "v0.9.37",
+      "newCount": 3,
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-13",
+      "releases": [
+        {
+          "id": 480244371,
+          "tag": "v0.9.37",
+          "name": "v0.9.37",
+          "kind": "release",
+          "publishedAt": "2026-12-13T09:06:10Z",
+          "url": "https://github.com/morehao/dsh-github-trending/releases/tag/v0.9.37",
+          "prerelease": false,
+          "draft": false,
+          "bodyExcerpt": "## 本次发布\n\n兼容 DSH 0.3.0-rc.1：放宽 engines/peer 版本区间并显式声明路由鉴权，使插件在新宿主下可正常加载。\n\n### 修复\n- 兼容 DSH 0.3.0-rc.1：`engines.dsh` 与 `@deepseek-ai/dsh-tools` peer 追加 `\u003e=0.3.0-rc.1 \u003c0.4.0-0` 分支，`webServer.register` 路由显式 `auth: 'required'`（#205）\n\n\u003cdetails\u003e\u003csummary\u003e原始变更记录（自动生成，未改写）\u003c/summary\u003e\n\n### Fixes\n\n- **dsh**: 兼容 DSH 0.3.0-rc.1（放宽版本区间 + 路由显式鉴权） (#205)\n\n**Full Changelog**: https://github.com/morehao/dsh-github-trending/compare/v0.9.36...v0.9.37\n\n\u003c/details\u003e\n",
+          "summary": "v0.9.37 为兼容性修复版本，目标是让插件在 DSH 0.3.0-rc.1 下正常加载。\n\n**主要变更**\n- 放宽版本约束：在 `engines.dsh` 和 `@deepseek-ai/dsh-tools` 的 peer 依赖中追加 `\u003e=0.3.0-rc.1 \u003c0.4.0-0` 区间，覆盖新宿主版本。\n- 路由鉴权显式化：`webServer.register` 路由补上 `auth: 'required'`，与新的宿主加载要求保持一致。\n\n**破坏性变更**\n- 无。本次仅调整版本区间与路由声明，未改动现有功能接口。\n\n**升级建议**\n- 使用或计划升级到 DSH 0.3.0-rc.1 的用户建议升级到本版本，否则插件可能因版本区间不匹配或路由鉴权缺失而无法加载。\n- 仍停留在旧版 DSH 的用户风险较低，可按常规节奏升级。",
+          "summarySource": "model"
+        },
+        {
+          "id": 476243037,
+          "tag": "v0.9.36",
+          "name": "v0.9.36",
+          "kind": "release",
+          "publishedAt": "2026-12-10T06:08:30Z",
+          "url": "https://github.com/morehao/dsh-github-trending/releases/tag/v0.9.36",
+          "prerelease": false,
+          "draft": false,
+          "bodyExcerpt": "## 本次发布\n\n新增周榜可指定触发星期，并修复错过触发日就永久丢一期的问题：现在开机后可自动补跑最近一期，且同一期内改设置不会重复投递。\n\n### 新增\n- 新增 `schedule.weekday`：周榜可指定触发星期（默认周日），设置页新增「周榜星期」下拉（#203）\n\n### 修复\n- 榜单调度改为「业务期键高水位」补跑：错过几天开机也能补最近一期，不再依赖当天 6 小时窗口（#203）\n- 补跑按该期日期归档并只跑榜单阶段，不再污染发版订阅；严格处理夏令时墙钟（#203）\n- 榜单与发版两条行程异常互相隔离，一条出错不再阻断另一条（#203）\n\n\u003cdetails\u003e\u003csummary\u003e原始变更记录（自动生成，未改写）\u003c/summary\u003e\n\n### Fixes\n\n- **schedule**: support weekly weekday and cross-day catch-up (#203)\n\n**Full Changelog**: https://github.com/morehao/dsh-github-trending/compare/v0.9.35...v0.9.36\n\n\u003c/details\u003e\n",
+          "summary": "v0.9.36 主要围绕周榜调度做了增强：新增可配置的触发星期，并修复了错过触发日导致整期丢失的问题。\n\n**主要变更**\n- 新增 schedule.weekday 配置项，周榜可指定触发星期，默认周日，设置页同步新增「周榜星期」下拉。\n- 榜单调度改为按「业务期键高水位」补跑，错过几天后开机也能补跑最近一期，不再依赖当天 6 小时窗口。\n- 补跑按该期日期归档，且只执行榜单阶段，不影响发版订阅；夏令时墙钟按严格方式处理。\n- 榜单与发版两条流程的异常相互隔离，一条出错不再阻断另一条。\n\n**破坏性变更**\n- 更新说明中未提及破坏性变更。\n\n**升级建议**\n- 此次修复解决了漏跑后整期丢失的实际问题，并新增周榜星期配置，行为更可控；有周榜使用需求的用户建议升级。",
+          "summarySource": "model"
+        },
+        {
+          "id": 475034561,
+          "tag": "v0.9.35",
+          "name": "v0.9.35",
+          "kind": "release",
+          "publishedAt": "2026-12-09T10:48:11Z",
+          "url": "https://github.com/morehao/dsh-github-trending/releases/tag/v0.9.35",
+          "prerelease": false,
+          "draft": false,
+          "bodyExcerpt": "## 本次发布\n\n修复了定时运行的产出周期配置不生效的问题。\n\n### 修复\n- 定时运行的「自动产出周期」现在真正按设置生效：设置页可勾选日/周/月（至少一项），不再无视配置恒跑三榜；旧配置缺该字段时仍默认三榜 (#198)\n\n\u003cdetails\u003e\u003csummary\u003e原始变更记录（自动生成，未改写）\u003c/summary\u003e\n\n### Fixes\n\n- **schedule**: 让 schedule.periods 真正可配置，按所选周期调度 (#198) (#200)\n\n**Full Changelog**: https://github.com/morehao/dsh-github-trending/compare/v0.9.34...v0.9.35\n\n\u003c/details\u003e\n",
+          "summary": "v0.9.35 是一个以修复为主的小版本，解决了定时运行产出周期配置不生效的问题。\n\n**主要变更**\n- 定时运行的「自动产出周期」现在会按设置页的配置生效，可勾选日、周、月，且至少需要选择一项。\n- 在此之前，无论配置如何，系统都会固定跑三个榜单；本版本不再无视该配置。\n- 对于旧配置中缺少该字段的情况，仍默认按三个榜单执行，以保持兼容。\n\n**破坏性变更**\n- 未发现破坏性变更，旧配置可继续沿用默认行为。\n\n**升级建议**\n- 如果你使用定时运行并按周期产出，建议升级，以便配置真正生效。\n- 若一直依赖固定跑三榜的旧行为，升级后请确认设置页中勾选的周期符合预期。",
+          "summarySource": "model"
+        }
+      ]
+    }
+  ]
+}

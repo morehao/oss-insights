@@ -1,7 +1,7 @@
 # OSS Insights Wiki 建设清单
 
 > 基线：`main@fc2a980`（2026-10-28）  
-> 核对时间：2026-11-25
+> 核对时间：2026-12-16
 > 范围：`/Users/morehao/Documents/study/ai-agent`、`/Users/morehao/Documents/study/ai-infra` 下的本地克隆
 
 ## 判定口径
@@ -16,16 +16,17 @@
 
 | 状态 | 数量 |
 |------|------|
-| 已建 wiki | 11 |
+| 已建 wiki | 12 |
 | 已有解读、缺 wiki | 38 |
 | 仓库内无任何文档 | 15 |
-| **合计（去重）** | **64** |
+| **合计（去重）** | **65** |
 
 > 本机共 65 个源码目录，其中 `openclaw` 在 `ai-agent` 与 `ai-infra` 各有一份克隆，去重后为 64 个项目。新增 `ai-agent/LoopForge` 为最初核对后新出现的本地克隆（已有 wiki，无独立解读目录）。
+> 新增 `ai-agent/Lework-wiki`：源码在 `~/Documents/works/yangu/corekg/Lework-fork`（不在上述 study 范围），已有 `ai-agent/Lework` 解读目录，本次新补 wiki。
 
 路径说明：已建 wiki 的条目，`·` 后是仓库内的文档目录；待建条目的 `·` 后默认是本机源码目录，文档入口在链接里；跨分类条目额外标注了源码路径。
 
-## 已建 wiki（11）
+## 已建 wiki（12）
 
 - [DeepSeek-Reasonix](ai-agent/DeepSeek-Reasonix-wiki/README.md) · `ai-agent/DeepSeek-Reasonix-wiki`
 - [DeepSeek Harness](ai-agent/deepseek-harness-wiki/README.md) · `ai-agent/deepseek-harness-wiki`
@@ -38,6 +39,7 @@
 - [Engram](ai-infra/engram-wiki/README.md) · `ai-infra/engram-wiki`
 - [MOVO](ai-agent/movo-wiki/README.md) · `ai-agent/movo-wiki`
 - [LoopForge](ai-agent/loopforge-wiki/README.md) · `ai-agent/loopforge-wiki` · 基线 `main@2ad5659`（源码 `ai-agent/LoopForge`）
+- [Lework](ai-agent/Lework-wiki/README.md) · `ai-agent/Lework-wiki` · 基线 `v0.18.42`（源码 `~/Documents/works/yangu/corekg/Lework-fork`）
 
 ## 待建：已有解读（38）
 

@@ -1,0 +1,62 @@
+{
+  "schema": 2,
+  "date": "2026-12-27",
+  "period": "weekly",
+  "contentHash": "sha256:baa0e0aef5457788d4aad5cfe6f5fcc46f200b4fc53fe01cdba2a417c1470d86",
+  "contentHashAlgo": "jcs-sha256-v1",
+  "coreVersion": "0.13.4",
+  "generatedAt": "2026-12-21T00:00:39.60875Z",
+  "count": 3,
+  "degraded": false,
+  "repos": [
+    {
+      "fullName": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "latestTag": "dsh-v0.3.0-rc.4",
+      "newCount": 3,
+      "periodStart": "2026-12-14",
+      "periodEnd": "2026-12-20",
+      "releases": [
+        {
+          "id": 486291263,
+          "tag": "dsh-v0.3.0-rc.4",
+          "name": "v0.3.0-rc.4",
+          "kind": "release",
+          "publishedAt": "2026-12-17T11:51:53Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.3.0-rc.4) | [English](#en-v0.3.0-rc.4)\n\n\u003ch3 id=\"cn-v0.3.0-rc.4\"\u003e体验优化\u003c/h3\u003e\n\n- 优化 Bash 工具的参数兼容性，执行时支持省略 `description` 参数直接运行命令。 @koalazf99\n\n\u003ch3 id=\"en-v0.3.0-rc.4\"\u003eImprovements\u003c/h3\u003e\n\n- Improve Bash tool parameter compatibility so commands run directly when `description` is omitted at execution time. by @koalazf99\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.3...dsh-v0.3.0-rc.4",
+          "summary": "本版本是 dsh-v0.3.0-rc.4，仅包含一处体验优化 crises 优化，属于轻量更新。\n\n**主要变更**\n- 优化pig 优化 Bash 工具的参数兼容性：执行命令时可省略 `description` 参数直接运行，不再因缺少该参数而受阻。\n\n**破坏性变更**\n- 无，本版本未提及任何不兼容或需迁移的改动。\n\n**升级建议**\n- 变化范围极小且为兼容性增强，风险低；依赖 Bash 工具、希望简化调用参数的场景可直接升级，其他场景按需跟进即可。",
+          "summarySource": "model"
+        },
+        {
+          "id": 484466018,
+          "tag": "dsh-v0.3.0-rc.3",
+          "name": "v0.3.0-rc.3",
+          "kind": "release",
+          "publishedAt": "2026-12-16T08:22:41Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.3.0-rc.3) | [English](#en-v0.3.0-rc.3)\n\n\u003ch3 id=\"cn-v0.3.0-rc.3\"\u003e新增功能\u003c/h3\u003e\n\n- 默认启用自动电脑操作（CUA）插件，并优化智能体和用户引导提醒。 @Tuyixiang, @CreatixChu\n\n### 体验优化\n\n- 优化自动电脑操作（CUA）投屏预览，并在界面中显示虚拟指针，呈现智能体操作移动轨迹和点击位置 @CreatixChu, @yudshj\n\n### 问题修复\n\n- 修复聊天模式在启用插件时会额外带入非预期工具的问题 @LegGasai\n- 修复 macOS 上 CUA 窗口截图可能选中虚拟指针或流光提示面板的问题 @yudshj\n- 修复 Windows 上 CUA 在操作失败或取消时完整释放已按下按键和鼠标按钮的问题 @CreatixChu\n- 修复 Windows 上 CUA 将 UWP 临时窗口当作可操作窗口及缩放截图误报尺寸失败的问题 @huoyaoyuan\n\n\u003ch3 id=\"en-v0.3.0-rc.3\"\u003eNew Features\u003c/h3\u003e\n\n- Enabled the Computer Use (CUA) plugin by default and improved guidance and reminders for agents and users by @Tuyixiang, @CreatixChu\n\n### Improvements\n\n- Improved the Computer Use (CUA) screen-cast preview with a virtual pointer that shows the agent's movement path and click locations by @CreatixChu, @yudshj\n\n### Bug Fixes\n\n- Fixed Chat mode bringing in unexpected extra tools when plugins are enabled by @LegGasai\n- Fixed macOS CUA window captures selecting the virtual pointer or glow hint panel by @yudshj\n- Fixed Windows CUA fully releasing pressed keys and mouse buttons after an operation fails or is cancelled by @CreatixChu\n- Fixed Windows CUA treating transient UWP windows as operable and falsely reporting scaled-capture size failures by @huoyaoyuan\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.2...dsh-v0.3.0-rc.3",
+          "summary": "dsh-v0.3.0-rc.3 的主要变化是默认启用 CUA（自动电脑操作）插件，并修复了多平台稳定性问题。\n\n**主要变更**\n- 默认启用自动电脑操作（CUA）插件，同时优化面向智能体与用户的引导提醒\n- 优化 CUA 投屏预览，界面中显示虚拟指针，可呈现智能体的移动轨迹与点击位置\n\n**问题修复**\n- 修复聊天模式在启用插件时额外带入非预期工具的问题\n- 修复 macOS 上 CUA 窗口截图可能选中虚拟指针或流光提示面板的问题\n- 修复 Windows 上 CUA 操作失败或取消后未完整释放已按下的按键和鼠标按钮的问题\n- 修复 Windows 上 CUA 将 UWP 临时窗口当作可操作窗口，以及缩放截图误报尺寸失败的问题\n\n**破坏性变更**\n- 发布说明未提及破坏性变更\n\n**升级建议**\n- 本次为候选版本，修复了几处平台兼容性缺陷，并默认开启 CUA 插件；需要电脑操作能力的用户可优先验证，但默认启用行为变化可能影响既有配置，升级前建议确认相关设置。",
+          "summarySource": "model"
+        },
+        {
+          "id": 481315186,
+          "tag": "dsh-v0.3.0-rc.2",
+          "name": "v0.3.0-rc.2",
+          "kind": "release",
+          "publishedAt": "2026-12-14T08:36:36Z",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.2",
+          "prerelease": true,
+          "draft": false,
+          "bodyExcerpt": "[中文](#cn-v0.3.0-rc.2) | [English](#en-v0.3.0-rc.2)\n\n\u003ch3 id=\"cn-v0.3.0-rc.2\"\u003e新增功能\u003c/h3\u003e\n\n- 自动电脑操作（Computer Use）功能可在插件页的「内置插件配置」中开启。 @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng\n\n### 问题修复\n\n- 针对经 NPM 发布的 Computer Use 辅助程序进行签名。 @yudshj\n- 兼容旧版 profile 中弃用的 `agents` 配置导启动失败的问题。 @Dudu-0223\n- 修复会话面板中展开行为可能非预期的问题。 @Tuyixiang\n\n### 其他变更\n\n- 提供 cua-mcp 官方模板，可通过 `dsh --profile cua-mcp` 方式直接启动。 @LegGasai\n\n\u003ch3 id=\"en-v0.3.0-rc.2\"\u003eNew Features\u003c/h3\u003e\n\n- Enable Computer Use from Built-in plugin configuration in the Plugins page. by @CreatixChu, @Tuyixiang, @Dudu-0223, @he-yufeng\n\n### Bug Fixes\n\n- Sign the Computer Use helper distributed via npm. by @yudshj\n- Fix startup failures caused by deprecated `agents` configuration in legacy profiles. by @Dudu-0223\n- Fix unexpected section expansion behavior in the session panel. by @Tuyixiang\n\n### Chores\n\n- Add an official cua-mcp profile template that launches directly with `dsh --profile cua-mcp`. by @LegGasai\n\nFull Changelog: https://github.com/deepseek-ai/deepseek-harness/compare/dsh-v0.3.0-rc.1...dsh-v0.3.0-rc.2",
+          "summary": "dsh-v0.3.0-rc.2 是一个候选版本，主要让 Computer Use 功能可由插件页的「内置插件配置」开启，并补上了 npm 分发辅助程序的签名与若干兼容性修复。\n\n**主要变更**\n- 自动电脑操作（Computer Use）可在插件页的「内置插件配置」中开启。\n- 提供官方 cua-mcp 模板，可用 `dsh --profile cua-mcp` 直接启动。\n\n**问题修复**\n- 对经 NPM 发布的 Computer Use 辅助程序进行签名。\n- 兼容旧版 profile 中已弃用的 `agents` 配置，修复由此导致的启动失败。\n- 修复会话面板中展开行为可能非预期的问题。\n\n**破坏性变更**\n- 未列出明确的破坏性变更。\n\n**升级建议**\n- 这是 rc 候选版本，可按需升级；如使用插件页开启 Computer Use，或依赖 cua-mcp 模板，建议升级以获取签名与兼容性修复。",
+          "summarySource": "model"
+        }
+      ]
+    }
+  ]
+}

@@ -4,6 +4,7 @@
 
 | 日期 | 数量 | 降级 | 摘要 |
 |---|---|---|---|
+| 2026-12-27 | 3 | false | [2026-W52](trending/releases/_weekly/2026/2026-W52.md) |
 | 2026-12-20 | 5 | false | [2026-W51](trending/releases/_weekly/2026/2026-W51.md) |
 | 2026-12-13 | 1 | false | [2026-W50](trending/releases/_weekly/2026/2026-W50.md) |
 | 2026-12-06 | 1 | false | [2026-W49](trending/releases/_weekly/2026/2026-W49.md) |
